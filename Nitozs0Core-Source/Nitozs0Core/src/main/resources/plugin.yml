@@ -1,0 +1,20 @@
+name: Nitozs0Core
+version: 1.0.0
+main: com.nitozs0.core.Nitozs0Core
+api-version: '1.21'
+author: _Nitozs0
+description: Soul revival, teams and infinite villager trading.
+commands:
+  soul:
+    description: Soul revival administration
+    usage: /soul reset <player|@a>
+    permission: nitozs0.admin
+  team:
+    description: Team management
+    usage: /team
+  leave:
+    description: Leave your team
+    usage: /leave team
+permissions:
+  nitozs0.admin:
+    default: op
